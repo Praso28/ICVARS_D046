@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the ICVARS 2026 paper below."
+title: "Comparative Evaluation of Immersive Virtual Reality and Document-Based Training for Industrial Gas Leak Response"
+type: software
+authors:
+  - family-names: Solanki
+    given-names: Pranay
+    affiliation: "IIIT Vadodara"
+  - family-names: Patil
+    given-names: Anuraag
+    affiliation: "IIIT Vadodara"
+  - family-names: Mazumdar
+    given-names: Pramit
+    affiliation: "IIIT Vadodara"
+  - family-names: Shah
+    given-names: Pratik
+    affiliation: "IIIT Vadodara"
+doi: 10.1109/ICVARS70356.2026.11683007
+repository-code: "https://github.com/Praso28/ICVARS_D046"
+keywords:
+  - virtual reality
+  - safety training
+  - emergency response
+  - unreal engine
+preferred-citation:
+  type: conference-paper
+  title: "Comparative Evaluation of Immersive Virtual Reality and Document-Based Training for Industrial Gas Leak Response"
+  authors:
+    - family-names: Solanki
+      given-names: Pranay
+    - family-names: Patil
+      given-names: Anuraag
+    - family-names: Mazumdar
+      given-names: Pramit
+    - family-names: Shah
+      given-names: Pratik
+  collection-title: "2026 10th International Conference on Intelligent Computing and Virtual & Augmented Reality Simulations (ICVARS)"
+  publisher:
+    name: IEEE
+  year: 2026
+  start: 127
+  end: 132
+  doi: 10.1109/ICVARS70356.2026.11683007
